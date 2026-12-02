@@ -7,4 +7,4 @@ The public pages of the Android app שיעורי אנגלית ("English for Hebr
   (`english-app-notes/step7/`, `render.py`).
 - `favicon.png` is still missing on purpose: it is the slot for the launcher icon the owner picks.
 - No trackers, no outside fonts or scripts.
-- Draft: not approved and not published yet. The effective dates are set at go-live.
+- Draft: not approved and not published yet. The effective dates are set before the first Play upload.
