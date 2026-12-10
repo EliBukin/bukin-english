@@ -7,4 +7,4 @@ The public pages of the Android app שיעורי אנגלית ("English for Hebr
   (`english-app-notes/step7/`, `render.py`).
 - `favicon.png` is the app icon (option C2, 192 px), copied from `english-app-notes/step7-icons/`.
 - No trackers, no outside fonts or scripts.
-- Approved texts. Effective date: 2026-12-07.
+- Approved texts. Effective date: 2026-12-10.
